@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Backendnote")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72f2ae31cba24f49c74ba8258c3d2bb759a3b9ec")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1b5eea84bd500a78a88c4d3d158ed8d1fbc904f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Backendnote")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Backendnote")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
